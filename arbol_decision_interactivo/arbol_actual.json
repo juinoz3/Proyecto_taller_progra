@@ -1,0 +1,26 @@
+{
+    "texto": "¿Se utiliza normalmente en la playa?",
+    "es_pregunta": true,
+    "hijo_si": {
+        "texto": "caca",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "sombrilla",
+            "es_pregunta": false,
+            "hijo_si": null,
+            "hijo_no": null
+        },
+        "hijo_no": {
+            "texto": "caca",
+            "es_pregunta": false,
+            "hijo_si": null,
+            "hijo_no": null
+        }
+    },
+    "hijo_no": {
+        "texto": "computadora",
+        "es_pregunta": false,
+        "hijo_si": null,
+        "hijo_no": null
+    }
+}

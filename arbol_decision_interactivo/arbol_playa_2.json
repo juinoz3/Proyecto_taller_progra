@@ -1,0 +1,116 @@
+{
+    "texto": "¿Es un animal que vive en el mar?",
+    "es_pregunta": true,
+    "hijo_si": {
+        "texto": "¿Respira aire en la superficie?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Tiene caparazón?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "delfín",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Es un mamífero de gran tamaño?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "tortuga marina",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "ballena",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Tiene el cuerpo alargado y varias filas de dientes?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "tiburón",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Tiene el cuerpo ancho y aplanado?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "mantarraya",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "pez payaso",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    },
+    "hijo_no": {
+        "texto": "¿Tiene tentáculos o brazos largos?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Tiene ocho brazos?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "cangrejo",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Su cuerpo es transparente y gelatinoso?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "pulpo",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "medusa",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Tiene cinco brazos en forma de estrella?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "estrella de mar",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Tiene pinzas visibles?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "caballito de mar",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "langosta",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    }
+}

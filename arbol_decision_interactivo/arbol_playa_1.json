@@ -1,0 +1,116 @@
+{
+    "texto": "¿Se utiliza principalmente para protegerse del sol?",
+    "es_pregunta": true,
+    "hijo_si": {
+        "texto": "¿Se lleva puesto en el cuerpo?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Cubre principalmente la cabeza?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "sombrilla",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se coloca sobre los ojos?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "gorra",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "gafas de sol",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Se aplica directamente sobre la piel?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "protector solar",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se instala clavándolo en la arena?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "toldo de playa",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "camisa con protección UV",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    },
+    "hijo_no": {
+        "texto": "¿Se utiliza principalmente dentro del agua?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Permite deslizarse sobre las olas?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "tabla de surf",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se utiliza para respirar y observar bajo el agua?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "snorkel",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "aletas de natación",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Se coloca en los pies para nadar?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "salvavidas",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se infla para jugar o flotar?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "pelota de playa",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "cometa",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    }
+}

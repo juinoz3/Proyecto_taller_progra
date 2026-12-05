@@ -1,0 +1,116 @@
+{
+    "texto": "¿Es un objeto que se lleva para pasar el día cómodamente en la playa?",
+    "es_pregunta": true,
+    "hijo_si": {
+        "texto": "¿Se utiliza principalmente para sentarse o recostarse?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Se extiende sobre la arena para secarse?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "toalla",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Tiene patas y se puede plegar?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "silla plegable",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "nevera portátil",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Se infla para flotar o descansar?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "bolso de playa",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se usa para mantener bebidas o comida frías?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "botella reutilizable",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "colchoneta inflable",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    },
+    "hijo_no": {
+        "texto": "¿Se utiliza para jugar o construir en la arena?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Tiene una hoja ancha para recoger arena?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "pala de arena",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Tiene dientes para mover o nivelar arena?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "rastrillo de playa",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "cubo",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Sirve para transportar arena y agua?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "concha marina",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Es un objeto decorativo que se encuentra o recoge en la orilla?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "pulsera de conchas",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "linterna resistente al agua",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    }
+}

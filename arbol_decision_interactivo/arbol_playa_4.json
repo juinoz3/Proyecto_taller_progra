@@ -1,0 +1,116 @@
+{
+    "texto": "¿Es una actividad que se realiza principalmente dentro del agua?",
+    "es_pregunta": true,
+    "hijo_si": {
+        "texto": "¿Se necesita una tabla para realizarla?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Se practica sobre las olas de pie?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "nadar",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se avanza de pie con un remo?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "surfear",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "bucear",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Se explora bajo el agua usando equipo de respiración?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "hacer snorkel",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se observa el fondo marino desde la superficie?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "esquí acuático",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "paddleboard",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    },
+    "hijo_no": {
+        "texto": "¿Se suele realizar con una pelota u objeto de juego?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Se golpea una pelota por encima de una red?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "jugar voleibol",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se lanza un disco entre participantes?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "construir castillos de arena",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "volar una cometa",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Se construyen figuras usando arena?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "jugar con frisbee",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se utiliza una caña o hilo para atrapar peces?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "pescar desde la orilla",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "correr por la arena",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    }
+}

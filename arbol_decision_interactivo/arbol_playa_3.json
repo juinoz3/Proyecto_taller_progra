@@ -1,0 +1,116 @@
+{
+    "texto": "¿Es algo que normalmente se bebe?",
+    "es_pregunta": true,
+    "hijo_si": {
+        "texto": "¿Se prepara principalmente con frutas?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Se obtiene directamente de un coco?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "agua",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Tiene burbujas?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "agua de coco",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "refresco",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Se exprime o licúa fruta para prepararlo?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "jugo natural",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Suele llevar leche o yogur?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "limonada",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "batido de frutas",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    },
+    "hijo_no": {
+        "texto": "¿Es un alimento frío o refrescante?",
+        "es_pregunta": true,
+        "hijo_si": {
+            "texto": "¿Se sirve normalmente en una bola o cono?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "sandía",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se prepara con hielo triturado?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "helado",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "granizado",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        },
+        "hijo_no": {
+            "texto": "¿Es una fruta grande con pulpa roja?",
+            "es_pregunta": true,
+            "hijo_si": {
+                "texto": "sándwich",
+                "es_pregunta": false,
+                "hijo_si": null,
+                "hijo_no": null
+            },
+            "hijo_no": {
+                "texto": "¿Se puede comer con las manos y suele ser crujiente?",
+                "es_pregunta": true,
+                "hijo_si": {
+                    "texto": "ensalada de frutas",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                },
+                "hijo_no": {
+                    "texto": "galletas",
+                    "es_pregunta": false,
+                    "hijo_si": null,
+                    "hijo_no": null
+                }
+            }
+        }
+    }
+}
